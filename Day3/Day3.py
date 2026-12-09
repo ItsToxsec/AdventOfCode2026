@@ -1,5 +1,4 @@
 #!/run/current-system/sw/bin/python3
-square_matrix = []
 locations = []
 line_num = 0
 
